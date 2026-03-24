@@ -1,0 +1,11 @@
+[project]
+name = "serp_tool"
+version = "0.1.0"
+description = "Parse competitors ad copies from Google Search"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = []
+
+
+[project.scripts]
+serp = "serp_tool.cli.main:app"
